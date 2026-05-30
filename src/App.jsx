@@ -1,7 +1,7 @@
 import { useLenis } from './hooks/useLenis';
 import { CustomCursor } from './components/CustomCursor';
 import { ScrollProgress } from './components/ScrollProgress';
-import { MeshBackground } from './components/MeshBackground';
+import { Scene3D } from './components/Scene3D';
 import { Preloader } from './components/Preloader';
 import { TerminalOverlay } from './components/TerminalOverlay';
 import { Navbar } from './components/Navbar';
@@ -22,7 +22,7 @@ function App() {
       <TerminalOverlay />
       <CustomCursor />
       <ScrollProgress />
-      <MeshBackground />
+      <Scene3D />
       
       <div className="relative z-10 w-full max-w-[1920px] mx-auto bg-transparent">
         <Navbar />
